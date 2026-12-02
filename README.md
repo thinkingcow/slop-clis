@@ -13,12 +13,12 @@ I use OSMAND to track all of my hikes; the GPX track files end up somewhere on m
 
 > "Remember that 11 mile hike we did at such and such a place a few years ago?  Can you send me the track?".
 
-Since the track files are named by date, I'd have to search through lots of files to find the right one. *find-tracks" does that for me - I specify a hike location, and it identifies all of the hikes I've recorded near there, and summarizes the date and distance.
+Since the track files are named by date, I'd have to search through lots of files to find the right one. *find-tracks* does that for me - I specify a hike location, and it identifies all of the hikes I've recorded near there, and summarizes the date and distance.
 
-On addition, *find-tracks" will create a single "combined" GPX file with all of the matching tracks that I can upload to a Google "mymap" to easily explore (or share)
+On addition, *find-tracks* will create a single "combined" GPX file with all of the matching tracks that I can upload to a Google "mymap" to easily explore (or share)
 hikes.
 
-To build "find-tracks", download `find-tracks.go` into a clean directory, and with a recent version of GO, run:
+To build *find-tracks*, download `find-tracks.go` into a clean directory, and with a recent version of GO, run:
 ```
 go mod init find-tracks
 go mody tidy
